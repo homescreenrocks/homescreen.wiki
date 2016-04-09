@@ -1,6 +1,28 @@
 # API paths for the restful interface
 
-## Login
-GET /.../.../
+## Debug
+GET `/hello`
+> writes a debug message into the server console
+> returns a debug json `{ "hello": "world" }`
 
-POST /
+## Modules
+GET `/getmodules`
+> returns all registered modules
+
+GET `/findmodules`
+> lets the backend search for (new) modules
+> returns /getmodules
+
+GET `/modules/:module/execute`
+> registers subroutes of :module
+
+## Settings
+GET `/settings`
+> returns all settings of core and all available modules
+
+GET `/settings/:module`
+> returns all settings of a specific module
+
+POST `/settings/:module/:key`
+> requires a value to set for a scpecifiy setting of a module
+> returns status of action
