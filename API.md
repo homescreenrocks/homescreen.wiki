@@ -25,4 +25,10 @@ GET `/settings/:module`
 
 POST `/settings/:module/:key`
 > requires a value to set for a scpecifiy setting of a module
-> returns status of action
+> returns status of Action `{"status": status}`
+status is one of 
+* MODULE_ERROR
+* KEY_ERROR
+* VALUE_CONTENT_ERROR
+* VALUE_TYPE_ERROR
+* OK
