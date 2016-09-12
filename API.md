@@ -1,5 +1,7 @@
 # API paths for the restful interface
 
+Endpoint for all requests: `/api/v1`
+
 ## Debug
 GET `/hello`
 > writes a debug message into the server console
