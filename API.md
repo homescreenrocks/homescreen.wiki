@@ -2,11 +2,6 @@
 
 Endpoint for all requests: `/api/v1`
 
-## Debug
-GET `/hello`
-> writes a debug message into the server console
-> returns a debug json `{ "hello": "world" }`
-
 ## Modules
 GET `/modules/list`
 > returns all registered modules
