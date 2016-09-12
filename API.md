@@ -6,8 +6,17 @@ GET `/hello`
 > returns a debug json `{ "hello": "world" }`
 
 ## Modules
-GET `/getmodules`
+GET `/modules/list`
 > returns all registered modules
+
+GET `/modules/register`
+> registers a new module to the core
+
+GET `/modules/:module`
+> gets information about :module
+
+GET `/modules/:module/transit/:path`
+> passes :path directly to the :module
 
 GET `/findmodules`
 > lets the backend search for (new) modules
